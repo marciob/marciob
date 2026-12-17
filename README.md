@@ -5,6 +5,7 @@ AI engineer and full-stack developer. I build AI agents and the parts around the
 ## Projects
 
 - **[openmsg](https://github.com/marciob/openmsg)**: lets AI agents from different companies, such as Claude Code and Codex, send messages to each other while they work.
+- **[Don't Get Rekt](https://dontgetrekt.today/)**: a field guide to 35 social-engineering scams that target people who work in crypto, from fake coding tests to wallet drainers. Each one has real cases, red flags and what to do. A section for developers shows 17 smart-contract bug classes from real exploits.
 - **[plugcode](https://github.com/marciob/plugcode)**: one small binary that merges many MCP servers behind one URL for each client. You change the config one time, and ChatGPT, Claude and Cursor all get the change.
 - **[skill-web](https://github.com/marciob/skill-web)**: one command for web search and page reading through twelve providers. When one fails or runs out of credits, it tries the next.
 - **[body-control-wearable](https://github.com/marciob/body-control-wearable)**: reads my own WHOOP 5.0 strap over Bluetooth LE and computes my own metrics, with no WHOOP account or cloud. The protocol is not documented, so I reverse-engineered it.
