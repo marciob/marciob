@@ -4,6 +4,7 @@ AI engineer and full-stack developer. I build AI agents and the parts around the
 
 ## Projects
 
+- **[musevault](https://github.com/marciob/musevault)**: lets Muse hold and spend onchain assets safely. An immutable smart-contract vault (~360 LOC) with continuous spending limits, NFT support, a timelock, and an instant kill switch.
 - **[openmsg](https://github.com/marciob/openmsg)**: lets AI agents from different companies, such as Claude Code and Codex, send messages to each other while they work.
 - **[Don't Get Rekt](https://dontgetrekt.today/)**: a guide to the scams that target people who work in crypto, with real cases and red flags.
 - **[plugcode](https://github.com/marciob/plugcode)**: one small binary that merges many MCP servers behind one URL for each client. You change the config one time, and ChatGPT, Claude and Cursor all get the change.
@@ -34,3 +35,4 @@ AI engineer and full-stack developer. I build AI agents and the parts around the
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/marciobdev/) · [Website](https://marcio.online/) · [X](https://x.com/heymakio)
+
